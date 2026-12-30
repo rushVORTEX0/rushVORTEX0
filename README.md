@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=rushVORTEX0&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turkish%20Software%20Developer%20%7C%20Full-Stack%20%E2%80%A2%20AI%20%E2%80%A2%20Mobile%20%E2%80%A2%20Web%20Design&descAlignY=60&descSize=16" alt="rushVORTEX0 Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=rushVORTEX0&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turkish%20Software%20Developer%20%7C%20Full-Stack%20%E2%80%A2%20AI%20%E2%80%A2%20Mobile%20%E2%80%A2%20Web%20Design&descAlignY=60&descSize=16" alt="rushVORTEX Header" />
 
 <!-- Dynamic Typing Intro -->
 <a href="https://github.com/rushVORTEX0">
