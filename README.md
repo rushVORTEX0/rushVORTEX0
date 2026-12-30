@@ -95,8 +95,8 @@ I'm **`rushVORTEX0`**, a passionate software developer from **Türkiye 🇹🇷*
 ## 📊 GitHub Overview
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rushVORTEX0&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4&text_color=E2E8F0" alt="rushVORTEX0 GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rushVORTEX0&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rushVORTEX0&theme=tokyonight" alt="rushVORTEX0 GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rushVORTEX0&theme=tokyonight" alt="Repos Per Language" />
 </div>
 
 <div align="center">
