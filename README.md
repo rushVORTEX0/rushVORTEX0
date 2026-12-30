@@ -57,14 +57,24 @@ I'm **`rushVORTEX0`**, a passionate software developer from **Türkiye 🇹🇷*
 
 ## 🚀 Featured Project
 
-### 🎯 `CS16_rushVORTEX` — Custom Counter-Strike 1.6 Engine & Modding Suite
-> *A custom Counter-Strike 1.6 client, engine modification, and automated asset-generation suite built on **Xash3D FWGS**.*
+### 🎯 [`CS16_rushVORTEX`](https://github.com/rushVORTEX0/CS16_rushVORTEX) — Custom Counter-Strike 1.6 Engine & Modding Suite
+> *A custom Counter-Strike 1.6 client, Tactical HUD, in-game Skin Changer, native C++ proxy hook, and automated asset-generation suite built on **Xash3D FWGS**.*
+
+<div align="center">
+  <a href="https://github.com/rushVORTEX0/CS16_rushVORTEX">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rushVORTEX0&repo=CS16_rushVORTEX&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4&text_color=E2E8F0" alt="CS16_rushVORTEX Repository Card" />
+  </a>
+</div>
+
+<br/>
 
 | Component | Technologies | Highlights |
 | :--- | :--- | :--- |
-| **Engine & Client Build** | `Xash3D FWGS`, `C++`, `Batch` | Custom CS 1.6 client and dedicated LAN server setup with quick-launch tooling |
+| **Custom Client & Tactical HUD** | `Xash3D FWGS`, `C++`, `CMake` | Custom `tactical_hud`, `skin_changer`, redesigned radar/scoreboard/sniper scope, and custom `mainui_cpp` menus (`SkinChanger`, `Gameplay`) |
 | **Native Proxy Module** | `C++`, `Win32 DLL` | Custom `hasar_proxy` DLL hook for extending gameplay & damage-handling behavior |
 | **Procedural Asset Pipeline** | `Python`, `C++` | Automated generators for custom weapon skins (including Valorant-style finishes), knives, gloves, skyboxes, UI assets, and audio |
+
+👉 **[Explore the full repository & source code →](https://github.com/rushVORTEX0/CS16_rushVORTEX)**
 
 ---
 
