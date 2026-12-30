@@ -58,7 +58,15 @@ I'm **`rushVORTEX0`**, a passionate software developer from **Türkiye 🇹🇷*
 ## 🚀 Featured Project
 
 ### 🎯 [`CS16_rushVORTEX`](https://github.com/rushVORTEX0/CS16_rushVORTEX) — Custom Counter-Strike 1.6 Engine & Modding Suite
-> *A custom Counter-Strike 1.6 client, Tactical HUD, in-game Skin Changer, native C++ proxy hook, and automated asset-generation suite built on **Xash3D FWGS**.*
+> *A custom Counter-Strike 1.6 client, Tactical HUD, 3D Skin Changer, H/INS Quick Command Menu, modern Desktop Launcher & zero-input-lag build on **Xash3D FWGS** (197 MB).*
+
+<div align="center">
+  <a href="https://github.com/rushVORTEX0/CS16_rushVORTEX">
+    <img src="https://raw.githubusercontent.com/rushVORTEX0/CS16_rushVORTEX/main/docs/images/banner.jpg" alt="CS16_rushVORTEX Banner" width="88%" />
+  </a>
+</div>
+
+<br/>
 
 <div align="center">
   <a href="https://github.com/rushVORTEX0/CS16_rushVORTEX">
