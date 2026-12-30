@@ -70,7 +70,7 @@ I'm **`rushVORTEX0`**, a passionate software developer from **Türkiye 🇹🇷*
 
 <div align="center">
   <a href="https://github.com/rushVORTEX0/CS16_rushVORTEX/releases/latest">
-    <img src="https://img.shields.io/badge/⬇️%20Download%20v1.0.4-Windows%20x64%20(197%20MB)-059669?style=for-the-badge" alt="Download v1.0.4" />
+    <img src="https://img.shields.io/badge/⬇️%20Download%20v1.0.5-Windows%20x64%20(196%20MB)-059669?style=for-the-badge" alt="Download v1.0.5" />
   </a>
   <a href="https://github.com/rushVORTEX0/CS16_rushVORTEX/releases">
     <img src="https://img.shields.io/github/downloads/rushVORTEX0/CS16_rushVORTEX/total?style=for-the-badge&color=F5A623&label=Downloads" alt="Downloads" />
