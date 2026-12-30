@@ -69,8 +69,14 @@ I'm **`rushVORTEX0`**, a passionate software developer from **Türkiye 🇹🇷*
 <br/>
 
 <div align="center">
-  <a href="https://github.com/rushVORTEX0/CS16_rushVORTEX">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rushVORTEX0&repo=CS16_rushVORTEX&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4&text_color=E2E8F0" alt="CS16_rushVORTEX Repository Card" />
+  <a href="https://github.com/rushVORTEX0/CS16_rushVORTEX/releases/latest">
+    <img src="https://img.shields.io/badge/⬇️%20Download%20v1.0.4-Windows%20x64%20(197%20MB)-059669?style=for-the-badge" alt="Download v1.0.4" />
+  </a>
+  <a href="https://github.com/rushVORTEX0/CS16_rushVORTEX/releases">
+    <img src="https://img.shields.io/github/downloads/rushVORTEX0/CS16_rushVORTEX/total?style=for-the-badge&color=F5A623&label=Downloads" alt="Downloads" />
+  </a>
+  <a href="https://github.com/rushVORTEX0/CS16_rushVORTEX/stargazers">
+    <img src="https://img.shields.io/github/stars/rushVORTEX0/CS16_rushVORTEX?style=for-the-badge&color=38BDF8" alt="Stars" />
   </a>
 </div>
 
@@ -89,12 +95,16 @@ I'm **`rushVORTEX0`**, a passionate software developer from **Türkiye 🇹🇷*
 ## 📊 GitHub Overview
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rushVORTEX0&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4&text_color=E2E8F0" alt="rushVORTEX0 GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rushVORTEX0&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rushVORTEX0&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4&text_color=E2E8F0" alt="rushVORTEX0 GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rushVORTEX0&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=rushVORTEX0&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rushVORTEX0&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=06B6D4&point=F5A623&area=true&hide_border=true" alt="Activity Graph" />
 </div>
 
 ---
