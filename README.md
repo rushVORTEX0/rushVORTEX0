@@ -62,7 +62,7 @@ I'm **`rushVORTEX0`**, a passionate software developer from **Türkiye 🇹🇷*
 
 <div align="center">
   <a href="https://github.com/rushVORTEX0/CS16_rushVORTEX">
-    <img src="https://raw.githubusercontent.com/rushVORTEX0/CS16_rushVORTEX/main/docs/images/banner.jpg" alt="CS16_rushVORTEX Banner" width="88%" />
+    <img src="https://raw.githubusercontent.com/rushVORTEX0/CS16_rushVORTEX/main/docs/images/skinchanger.png" alt="CS16_rushVORTEX In-Game 3D Skin Changer" width="88%" />
   </a>
 </div>
 
