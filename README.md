@@ -106,6 +106,7 @@ I'm **`rushVORTEX0`**, a passionate software developer from **Türkiye 🇹🇷*
 Interested in collaborating on **Full-Stack Web**, **Android Apps**, **AI Tools**, or **Game Modding**? Feel free to reach out or explore my upcoming repositories!
 
 [![GitHub Profile](https://img.shields.io/badge/GitHub-@rushVORTEX0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rushVORTEX0)
+[![Discord](https://img.shields.io/badge/Discord-Connect%20with%20me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1037768726369546301)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0F172A&height=110&section=footer" alt="Footer" />
 
